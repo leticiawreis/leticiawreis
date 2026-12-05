@@ -1,4 +1,15 @@
- <div align="center">
+<!-- BLUE-LILIES-BANNER -->
+<div align="center">
+
+<a href="https://leticiawreis.github.io/leticiawreis/lillies-blue.html">
+  <img src="./assets/lilies-banner.gif" width="100%" alt="Animated midnight-blue lilies — open the full WebGL animation" />
+</a>
+
+</div>
+
+<!-- END BLUE-LILIES-BANNER -->
+
+<div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:07111F,100:163A60&height=180&section=header&text=LET%C3%8DCIA&fontSize=55&fontColor=E8F0FA&fontAlignY=45&desc=COMPUTER%20SCIENCE%20STUDENT&descSize=13&descColor=9BC7F5&descAlignY=70" width="100%" />
 
