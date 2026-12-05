@@ -85,15 +85,16 @@ A project related to software testing and quality assurance, reflecting my inter
 
 [View Repository →](https://github.com/leticiawreis/QA_Teste)
 
+
 ---
 
 ## `04` — GITHUB STATISTICS
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=leticiawreis&show_icons=true&hide_border=true&bg_color=07111F&title_color=9BC7F5&icon_color=6EA8E8&text_color=E8F0FA&include_all_commits=true" />
+<img src="https://github-readme-stats.vercel.app/api?username=leticiawreis&show_icons=true&hide_border=true&bg_color=07111F&title_color=9BC7F5&icon_color=6EA8E8&text_color=E8F0FA&include_all_commits=true" height="170" alt="GitHub Statistics" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=leticiawreis&layout=compact&hide_border=true&bg_color=07111F&title_color=9BC7F5&text_color=E8F0FA" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=leticiawreis&layout=compact&langs_count=6&hide_border=true&bg_color=07111F&title_color=9BC7F5&text_color=E8F0FA" height="170" alt="Most Used Languages" />
 
 </div>
 
