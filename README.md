@@ -1,128 +1,118 @@
- <!-- Replace or customize anything you want -->
+ <div align="center">
 
-<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:07111F,100:163A60&height=180&section=header&text=LET%C3%8DCIA&fontSize=55&fontColor=E8F0FA&fontAlignY=45&desc=COMPUTER%20SCIENCE%20STUDENT&descSize=13&descColor=9BC7F5&descAlignY=70" width="100%" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:100D14,50:302039,100:572C52&height=180&section=header&text=Letícia&fontSize=65&fontColor=E8DDEB&fontAlignY=38&animation=fadeIn&desc=Somewhere%20between%20code%20and%20chaos.&descAlignY=60&descSize=15" width="100%" />
+### SOFTWARE DEVELOPMENT · PYTHON · AUTOMATION
 
-# `~/leticiawreis`
+*Turning curiosity into code and ideas into solutions.*
 
-### 💻 Computer Science Student | Aspiring Developer
-
-*Building things, breaking things, and learning along the way.*
-
-[![GitHub](https://img.shields.io/badge/GitHub-100D14?style=for-the-badge&logo=github&logoColor=E8DDEB)](https://github.com/leticiawreis)
+[![GitHub](https://img.shields.io/badge/GitHub-0D1D30?style=flat-square&logo=github&logoColor=9BC7F5)](https://github.com/leticiawreis)
+[![Profile Views](https://komarev.com/ghpvc/?username=leticiawreis&color=24527A&style=flat-square&label=PROFILE+VIEWS)](https://github.com/leticiawreis)
 
 </div>
 
 ---
 
-## 🕯️ About Me
+## `01` — ABOUT ME
 
-```python
-class Developer:
-    def __init__(self):
-        self.name = "Letícia"
-        self.role = "Computer Science Student"
-        self.languages = ["Python", "English"]
-        self.interests = [
-            "Software Development",
-            "Automation",
-            "Quality Assurance",
-            "APIs",
-            "Desktop Applications"
-        ]
-        self.current_focus = "Learning and building projects"
+Hello! I'm **Letícia**, a Computer Science student passionate about technology, software development, and problem-solving.
 
-    def motto(self):
-        return "Learning never stops."
-```
+I enjoy exploring how software works behind the scenes, building practical applications, and finding ways to make processes more efficient through automation.
 
-- 🎓 Computer Science student.
-- 🐍 Interested in Python development and automation.
-- ⚙️ Exploring software architecture and API integrations.
-- 🧪 Interested in software testing and quality assurance.
-- 🖤 Always curious about how things work behind the scenes.
+My interests include:
+
+- Software Development
+- Python Programming
+- Process Automation
+- Quality Assurance (QA)
+- API Integration
+- Desktop Applications
+
+I believe that becoming a good developer is a continuous process of learning, experimenting, and improving.
 
 ---
 
-## 🦇 Tech Stack
+## `02` — TECHNOLOGIES & TOOLS
 
-**Languages & Development**
+**Languages**
 
-![Python](https://img.shields.io/badge/Python-17131D?style=flat-square&logo=python&logoColor=B9A0D1)
-![QML](https://img.shields.io/badge/QML-17131D?style=flat-square&logo=qt&logoColor=9B78B8)
+![Python](https://img.shields.io/badge/Python-0D1D30?style=for-the-badge&logo=python&logoColor=9BC7F5)
+![HTML5](https://img.shields.io/badge/HTML5-0D1D30?style=for-the-badge&logo=html5&logoColor=9BC7F5)
+![CSS3](https://img.shields.io/badge/CSS3-0D1D30?style=for-the-badge&logo=css3&logoColor=9BC7F5)
+![JavaScript](https://img.shields.io/badge/JavaScript-0D1D30?style=for-the-badge&logo=javascript&logoColor=9BC7F5)
 
-**Tools & Technologies**
+**Frameworks & Technologies**
 
-![Git](https://img.shields.io/badge/Git-17131D?style=flat-square&logo=git&logoColor=C98B9D)
-![GitHub](https://img.shields.io/badge/GitHub-17131D?style=flat-square&logo=github&logoColor=E8DDEB)
-![Qt](https://img.shields.io/badge/Qt-17131D?style=flat-square&logo=qt&logoColor=8BAF9A)
-![REST API](https://img.shields.io/badge/REST_APIs-17131D?style=flat-square&logo=fastapi&logoColor=B9A0D1)
-![Excel](https://img.shields.io/badge/Excel-17131D?style=flat-square&logo=microsoftexcel&logoColor=8BAF9A)
+![Qt](https://img.shields.io/badge/Qt-0D1D30?style=for-the-badge&logo=qt&logoColor=9BC7F5)
+![QML](https://img.shields.io/badge/QML-0D1D30?style=for-the-badge&logo=qt&logoColor=9BC7F5)
+![REST API](https://img.shields.io/badge/REST_API-0D1D30?style=for-the-badge&logo=fastapi&logoColor=9BC7F5)
 
----
+**Tools**
 
-## 🩸 Featured Projects
-
-### 🎧 Spotify Playlist Exporter
-
-A Python desktop application that integrates with the official Spotify API to export playlist metadata into Excel spreadsheets.
-
-**Technologies:** Python · Qt Quick · QML · Spotipy · Excel
-
-[![Repository](https://img.shields.io/badge/View_Repository-302039?style=for-the-badge&logo=github&logoColor=white)](https://github.com/leticiawreis/spotify_playlist_exporter)
+![Git](https://img.shields.io/badge/Git-0D1D30?style=for-the-badge&logo=git&logoColor=9BC7F5)
+![GitHub](https://img.shields.io/badge/GitHub-0D1D30?style=for-the-badge&logo=github&logoColor=9BC7F5)
+![Excel](https://img.shields.io/badge/Excel-0D1D30?style=for-the-badge&logo=microsoftexcel&logoColor=9BC7F5)
 
 ---
 
-## 📚 Currently Exploring
+## `03` — FEATURED PROJECTS
 
-- Python application development.
-- Software architecture and clean code.
-- Automated testing and QA.
-- API integrations and data processing.
-- Desktop application development.
+### Spotify Playlist Exporter
+
+A Python desktop application designed to integrate with the Spotify API and export playlist information into Excel spreadsheets.
+
+**Tech stack:** Python · Qt Quick · QML · Spotipy · Excel
+
+[View Repository →](https://github.com/leticiawreis/spotify_playlist_exporter)
 
 ---
 
-## 📊 GitHub Statistics
+### Robo-SIAPE
+
+A Python project focused on automation and software development.
+
+**Tech stack:** Python
+
+[View Repository →](https://github.com/leticiawreis/Robo-SIAPE)
+
+---
+
+### QA_Teste
+
+A project related to software testing and quality assurance, reflecting my interest in application reliability and validation.
+
+**Tech stack:** Python
+
+[View Repository →](https://github.com/leticiawreis/QA_Teste)
+
+---
+
+## `04` — GITHUB STATISTICS
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=leticiawreis&show_icons=true&hide_border=true&bg_color=100D14&title_color=B99ACB&icon_color=C98B9D&text_color=DED5E2&include_all_commits=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=leticiawreis&show_icons=true&hide_border=true&bg_color=07111F&title_color=9BC7F5&icon_color=6EA8E8&text_color=E8F0FA&include_all_commits=true" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=leticiawreis&layout=compact&hide_border=true&bg_color=100D14&title_color=B99ACB&text_color=DED5E2" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=leticiawreis&layout=compact&hide_border=true&bg_color=07111F&title_color=9BC7F5&text_color=E8F0FA" />
 
 </div>
 
 ---
 
-## 🕸️ A Little More About Me
+## `05` — CURRENT FOCUS
 
-> "There is beauty in the process of becoming."
+- Improving my Python development skills.
+- Exploring software architecture and clean code.
+- Learning more about automation and testing.
+- Developing practical software projects.
+- Expanding my knowledge of software engineering.
 
-I believe that every project, every mistake, and every new challenge is part of becoming a better developer.
-
-Still learning. Still building. Still becoming.
+---
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:572C52,50:302039,100:100D14&height=100&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:163A60,100:07111F&height=100&section=footer&text=LEARN.%20BUILD.%20EVOLVE.&fontSize=20&fontColor=E8F0FA&fontAlignY=55" width="100%" />
 
-**`made with curiosity, coffee & a little darkness. 🖤`**
+*Building my future, one line of code at a time.*
 
 </div>
-
-<!--
-**leticiawreis/leticiawreis** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
