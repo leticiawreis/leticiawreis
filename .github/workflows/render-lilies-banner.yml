@@ -1,0 +1,118 @@
+name: Build blue lilies README banner
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  render-banner:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Install browser and image tools
+        run: |
+          npm install playwright
+          npx playwright install --with-deps chromium
+          python -m pip install pillow
+
+      - name: Capture the published WebGL lilies animation
+        run: |
+          mkdir -p assets
+          cat > capture.cjs <<'EOF'
+          const { chromium } = require('playwright');
+          (async () => {
+            const browser = await chromium.launch({
+              headless: true,
+              args: [
+                '--enable-webgl',
+                '--ignore-gpu-blocklist',
+                '--use-gl=angle',
+                '--use-angle=swiftshader',
+                '--enable-unsafe-swiftshader'
+              ]
+            });
+            const page = await browser.newPage({
+              viewport: { width: 1200, height: 340 },
+              deviceScaleFactor: 1
+            });
+            await page.goto(
+              'https://leticiawreis.github.io/leticiawreis/lillies-blue.html',
+              { waitUntil: 'networkidle', timeout: 90000 }
+            );
+            await page.waitForTimeout(2500);
+            for (let i = 0; i < 16; i++) {
+              await page.screenshot({ path: `frame-${String(i).padStart(2, '0')}.png` });
+              await page.waitForTimeout(180);
+            }
+            await browser.close();
+          })().catch(err => { console.error(err); process.exit(1); });
+          EOF
+          node capture.cjs
+
+      - name: Assemble optimized animated GIF
+        run: |
+          python - <<'PY'
+          from PIL import Image
+          from pathlib import Path
+          frames = []
+          for p in sorted(Path('.').glob('frame-*.png')):
+              im = Image.open(p).convert('RGB')
+              im = im.resize((900, 255), Image.Resampling.LANCZOS)
+              frames.append(im.convert('P', palette=Image.Palette.ADAPTIVE, colors=128))
+          if len(frames) < 2:
+              raise SystemExit("Not enough frames were captured.")
+          frames[0].save(
+              "assets/lilies-banner.gif",
+              save_all=True,
+              append_images=frames[1:],
+              duration=180,
+              loop=0,
+              optimize=True,
+              disposal=2
+          )
+          print("Created assets/lilies-banner.gif")
+          PY
+
+      - name: Add animated lilies banner to profile README
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          p = Path("README.md")
+          text = p.read_text(encoding="utf-8")
+          marker = '<!-- BLUE-LILIES-BANNER -->'
+          block = """<!-- BLUE-LILIES-BANNER -->
+          <div align="center">
+
+          <a href="https://leticiawreis.github.io/leticiawreis/lillies-blue.html">
+            <img src="./assets/lilies-banner.gif" width="100%" alt="Animated midnight-blue lilies — open the full WebGL animation" />
+          </a>
+
+          </div>
+
+          <!-- END BLUE-LILIES-BANNER -->"""
+          if marker not in text:
+              text = block + "\n\n" + text.lstrip()
+          p.write_text(text, encoding="utf-8")
+          PY
+
+      - name: Commit generated banner and README
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/lilies-banner.gif README.md
+          git commit -m "feat(profile): add animated midnight-blue lilies banner" || exit 0
+          git push
